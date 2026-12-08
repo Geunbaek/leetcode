@@ -5,7 +5,7 @@ class Solution:
         r = sum(nums)
 
         ans = n
-        av = 1_000_000_000_000
+        av = 10_000_000_000
         for i in range(n):
             l += nums[i]
             r -= nums[i]
