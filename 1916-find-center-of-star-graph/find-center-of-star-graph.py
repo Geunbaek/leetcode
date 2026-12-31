@@ -1,13 +1,5 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        n = len(edges) + 1
-        degrees = [0 for _ in range(n + 1)]
+        (u1, v1), e2 = edges[0], edges[1]
 
-        for u, v in edges:
-            degrees[u] += 1
-            degrees[v] += 1
-        
-        for i in range(1, n + 1):
-            if degrees[i] == n - 1:
-                return i
-        return -1
+        return u1 if u1 in e2 else v1
