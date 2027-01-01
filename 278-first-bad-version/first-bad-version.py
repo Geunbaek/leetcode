@@ -3,7 +3,7 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        l, r = 0, n
+        l, r = 0, 2**31 - 1
 
         while l <= r:
             mid = (l + r) // 2
